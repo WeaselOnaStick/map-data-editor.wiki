@@ -1,18 +1,18 @@
 # [Home](Home)
 # **Main Modules**
-### Roads Module
- * [A little bit about Roads](about-roads)
- * [File Management Tab](Roads-File-Management-Tab)
- * [Roads Tab](Roads-Tab)
- * [Road Shapes tab](Road-Shapes-Tab)
- * [Intersections Tab](Intersections-Tab)
-### Paths Module
- * [A little bit about paths](about-paths)
- * [File Management Tab](Paths-File-Management-Tab)
- * [ Tab](-Tab)
-### Fences Module
- *
+### [Roads Module](Roads-Module)
+1. [A little bit about Roads](about-roads)
+2. [File Management Tab](Roads-File-Management-Tab)
+3. [Roads Tab](Roads-Tab)
+4. [Road Shapes tab](Road-Shapes-Tab)
+5. [Intersections Tab](Intersections-Tab)
+### [Paths Module](Paths-Module)
+1. [A little bit about paths](about-paths)
+2. [File Management Tab](Paths-File-Management-Tab)
+3. [Pedestrian Paths Tab](Paths-Tab)
+### [Fences Module](Fences-Module)
+ * [A little bit about fences](about-fences)
  * [File Management Tab](Fences-File-Management-Tab)
- * [ Tab](-Tab)
+ * [Fences Tab](Fences-Tab)
 ### Locators Module
  #TODO
