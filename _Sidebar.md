@@ -11,8 +11,8 @@
 2. [File Management Tab](Paths-File-Management-Tab)
 3. [Pedestrian Paths Tab](Paths-Tab)
 ### [Fences Module](Fences-Module)
- * [A little bit about fences](about-fences)
- * [File Management Tab](Fences-File-Management-Tab)
- * [Fences Tab](Fences-Tab)
+1. [A little bit about fences](about-fences)
+2. [File Management Tab](Fences-File-Management-Tab)
+3. [Fences Tab](Fences-Tab)
 ### Locators Module
  #TODO
