@@ -20,4 +20,4 @@ Latest experimental release:
 
 ![](https://i.imgur.com/hmmXrz0.png)
 
-Now you should be ready to use the add-on. Navigate sidebar for more info about each module.
+Now you should be ready to use the add-on. Navigate the sidebar for more info about each module.
