@@ -13,3 +13,11 @@ Latest experimental release:
  * In Blender: `Edit` > `Preferences` > `Add-ons` > `Install...`
  * Choose a ZIP you just downloaded
  * Enable the add-on
+
+![](https://i.imgur.com/aNVsnOK.png)
+
+###### You can toggle individual add-on modules so they don't appear in the sidebar
+
+![](https://i.imgur.com/hmmXrz0.png)
+
+Now you should be ready to use the add-on. Navigate sidebar for more info about each module.
