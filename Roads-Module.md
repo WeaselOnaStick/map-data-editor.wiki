@@ -29,6 +29,8 @@ Road Shapes are physical objects that define a road. I use specific mesh objects
 1. There should be 2 road shapes in each road. One of those road shapes should have parts of it inside road's *start intersection*, and another one - road's *end intersection*
 2. Each inside shape (the ones not touching the intersections) should be connected to another road shape by having vertices snap at exact same locations. So if you have 2 road shapes (A & B) front left/right vert of A should be snapped to a back left/right bert of B. This is easily done by enabling [Blender's vertex snapping](https://docs.blender.org/manual/en/2.83/editors/3dview/controls/snapping.html#transform-snap)
 ## Intersections
+![](https://i.imgur.com/WugIMLW.png)
+
 
 ## File Management Tab
 ## Roads Tab
