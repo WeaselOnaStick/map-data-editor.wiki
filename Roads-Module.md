@@ -1,4 +1,4 @@
-## A little bit about Roads
+## A little bit about Road networks
 In SHAR, road networks are systems of special entities that define:
 1. How traffic cars move
 2. How AI cars drive
