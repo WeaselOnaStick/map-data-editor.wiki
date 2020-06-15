@@ -1,4 +1,4 @@
-# [General Info]()
+# [Home: Setting up the add-on]()
 # **Main Modules**
 ### [Roads Module](Roads-Module)
 1. [A little bit about Roads](Roads-Module#a-little-bit-about-roads)
