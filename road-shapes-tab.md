@@ -16,7 +16,9 @@ While using this tab, make sure the proper road collection is selected in [roads
 ### Creating
  - `Create a row of road pieces` - create a row of road shapes with parameters 
 ![](https://media3.giphy.com/media/KZHCkm6C4c9b30ajgv/giphy.gif)
- - `Create elliptic road`
- - `2 Create bezier`
- - `Prepare bezier road`
- - `Finalize bezier road`
+ - `Create elliptic road` - create a set of road shapes in a form of ellipse
+![](https://media0.giphy.com/media/U3sOWteInd2HTUDkDs/giphy.gif)
+ - `Create bezier` - these 2 operators work well in conjunction with each other to create road shapes using curves
+![](https://media1.giphy.com/media/YMH4MOvqYSyMT27Afb/giphy.gif)
+   - `Prepare bezier road` - create a base curve ready for editing and finalizing
+   - `Finalize bezier road` - turn a valid curve object into a set of road shapes
