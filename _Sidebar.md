@@ -1,4 +1,4 @@
-# [Home: Setting up the add-on](Home)
+# [Setting up](Home)
 # **Main Modules**
 ### Roads Module
 1. [About Road Networks](about-road-networks)
