@@ -1,5 +1,5 @@
 # About Road networks
-In SHAR, road networks define:
+In SHAR road networks define:
 1. How traffic cars move
 2. How AI cars drive
 3. How to lay out directional green/red arrows
