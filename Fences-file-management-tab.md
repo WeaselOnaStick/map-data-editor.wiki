@@ -2,13 +2,13 @@
 
 This tab allows you to import/export fences.
 
-### To import fences from SHAR level:
+### P3D -> Blender
  - **make sure you're using [Pure3D Editor 4.4+](https://donutteam.com/downloads/Pure3DEditor4)**
  - Open any level's X_TERRA.p3d file
  - `Tools` > `Export All Fence...`
  - In blender: `WMDE Fences` > `File Management Tab` > `Import Fences...`
 
-### To export fences from blender file:
+### Blender -> P3D
  - `WMDE Fences` > `File Management Tab` > `Export Fences...`
  - **make sure you're using [Pure3D Editor 4.4+](https://donutteam.com/downloads/Pure3DEditor4)**
  - Open any level's X_TERRA.p3d file
