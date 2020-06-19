@@ -1,6 +1,6 @@
 # About pedestrian paths
 
-In SHAR Pedestrian paths (or simply paths) define where pedestrians are spawned and where do they walk on their own.
+In SHAR, Pedestrian paths (or simply paths) define where pedestrians are spawned and where do they walk on their own.
 In essence, every path is just an array of points in 3D space. Pedestrians spawn on those paths and slowly move from one point to another until interrupted by player/other pedestrians
 ##### (apparently paths don't have to be snapped to ground collision)
 ![](https://i.imgur.com/7gQyFvz.jpg)
