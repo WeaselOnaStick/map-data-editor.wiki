@@ -2,7 +2,7 @@
 
 This tab allows you to import/export entire road networks or just specific ones.
 
-### To import a road network from SHAR level:
+### P3D -> Blender
  - **make sure you're using [Pure3D Editor 4.4+](https://donutteam.com/downloads/Pure3DEditor4)**
  - Open any level's X_TERRA.p3d file
  - `Tools` > `Export All Roads...`
@@ -10,7 +10,7 @@ This tab allows you to import/export entire road networks or just specific ones.
 
 `Try to Sort` - Create a subcollection for every region based on road's name
 
-### To export a road network from blender file:
+### Blender -> P3D
  - `WMDE Roads` > `File Management Tab` > `Export Roads...`
  - **make sure you're using [Pure3D Editor 4.4+](https://donutteam.com/downloads/Pure3DEditor4)**
  - Open any level's X_TERRA.p3d file
