@@ -1,7 +1,7 @@
 ## Roads File Management Tab
 ![](https://i.imgur.com/Mhuo22z.png)
 
-This tab allows you to import/export entire road network.
+This tab allows you to import/export entire road networks or just specific ones.
 
 ### To import a road network from SHAR level:
  - **make sure you're using [Pure3D Editor 4.4+](https://donutteam.com/downloads/Pure3DEditor4)**
@@ -9,7 +9,7 @@ This tab allows you to import/export entire road network.
  - `Tools` > `Export All Roads...`
  - In blender: `WMDE Roads` > `File Management Tab` > `Import All Roads...`
 
-`Try to Sort` - Create a sub collection for every region based on road's name
+`Try to Sort` - Create a subcollection for every region based on road's name
 
 ### To export a road network from blender file:
  - `WMDE Roads` > `File Management Tab` > `Export All Roads...`
