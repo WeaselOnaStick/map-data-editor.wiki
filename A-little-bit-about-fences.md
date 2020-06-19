@@ -4,7 +4,7 @@ Fence chunks are vertical, infinitely tall collision that is only collidable on 
 
 <img src="https://i.imgur.com/IomlYw1.jpg" width=75% height=75%/>
 
- - In Blender, the front face is colored blue, and the back face is colored red. (Activate face orientation in [Fences Tab](fences-tab))
+ - In Blender, I decided to use extruded 2D poly curves to represent fences. The front face of a fence is colored blue, and the back face is colored red. (Activate face orientation in [Fences Tab](fences-tab))
 
 <img src="https://i.imgur.com/KSyIck9.jpg" width=75% height=75%/>
 
