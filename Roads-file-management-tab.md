@@ -1,5 +1,5 @@
 ## Roads File Management Tab
-![](https://i.imgur.com/Mhuo22z.png)
+![](https://i.imgur.com/PbJ61QZ.jpg)
 
 This tab allows you to import/export entire road networks or just specific ones.
 
@@ -7,12 +7,12 @@ This tab allows you to import/export entire road networks or just specific ones.
  - **make sure you're using [Pure3D Editor 4.4+](https://donutteam.com/downloads/Pure3DEditor4)**
  - Open any level's X_TERRA.p3d file
  - `Tools` > `Export All Roads...`
- - In blender: `WMDE Roads` > `File Management Tab` > `Import All Roads...`
+ - In blender: `WMDE Roads` > `File Management Tab` > `Import Roads...`
 
 `Try to Sort` - Create a subcollection for every region based on road's name
 
 ### To export a road network from blender file:
- - `WMDE Roads` > `File Management Tab` > `Export All Roads...`
+ - `WMDE Roads` > `File Management Tab` > `Export Roads...`
  - **make sure you're using [Pure3D Editor 4.4+](https://donutteam.com/downloads/Pure3DEditor4)**
  - Open any level's X_TERRA.p3d file
  - in Pure3D Editor: `Tools` > `Import All Roads...`
