@@ -1,4 +1,4 @@
-## About Road networks
+# About Road networks
 In SHAR, road networks define:
 1. How traffic cars move
 2. How AI cars drive
@@ -33,7 +33,7 @@ Road Shapes are physical objects that define a road. I use specific mesh objects
  (that help form an arrow) are decorative/informative. There is [a special operator]() That pushes those support verts to proper positions. You are free to edit these meshes but for them to work in SHAR there are some rules you should abide(but you're free to experiment and see if it doesn't crash):
 1. There should be 2 road shapes in each road. One of those road shapes should have parts of it inside road's *start intersection*, and another one - road's *end intersection*
 2. Each inside shape (the ones not touching the intersections) should be connected to another road shape by having vertices snap at exact same locations. So if you have 2 road shapes (A & B) front left/right vert of A should be snapped to a back left/right bert of B. This is easily done by enabling [Blender's vertex snapping](https://docs.blender.org/manual/en/2.83/editors/3dview/controls/snapping.html#transform-snap)
-## Intersections
+# Intersections
 ###### Three disconnected intersections
 ![](https://i.imgur.com/WugIMLW.png)
 
