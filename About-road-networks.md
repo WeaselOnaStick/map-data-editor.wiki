@@ -37,7 +37,7 @@ Road Shapes are physical objects that define a road. I use specific mesh objects
 ###### Three disconnected intersections
 ![](https://i.imgur.com/WugIMLW.png)
 
-Intersections are the entities that have to be connected via roads and their road shapes. Despite its name, they are not always placed at an intersection of 2 roads. They are required at each end of roads. I use empty objects with "Sphere" display type to represent SHAR's intersections. I made special constraints on these objects so their scale along X,Y and Z coordinates always match. You can change their radius via [Intersections tab]() or by simply scaling them. The only interesting property they have is:
+Intersections are the entities that have to be connected via roads and their road shapes. Despite its name, they are not always placed at an intersection of 2 roads. They are required at both ends of each road. I use empty objects with "Sphere" display type to represent SHAR's intersections. I made special constraints on these objects so their scale along X,Y and Z coordinates always match. You can change their radius via [Intersections tab]() or by simply scaling them. The only interesting property they have is:
  - Road behaviour - This parameter indicates how traffic cars move inside the intersection:
    - 3 - traffic car doesn't stop
    - 1 - traffic car stops before going through (emulates traffic lights)
