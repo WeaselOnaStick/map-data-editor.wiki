@@ -19,6 +19,7 @@ This tab allows you to import/export entire road networks or just specific ones.
 ![](https://i.imgur.com/wYJNtmp.png)
 
 `Selected Only` - only export roads that have some road shapes selected and only selected intersection objects
+(import these .p3dxml files manually inside TERRA file not to override existing roads)
 
 `Check Validity` - Check if the road network is valid before exporting. (Graph connectivity and proper attachment of road shapes to each other/intersections)
 
