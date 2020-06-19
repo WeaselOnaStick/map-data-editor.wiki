@@ -2,13 +2,13 @@
 
 This tab allows you to import/export paths.
 
-### To import paths from SHAR level:
+### P3D -> Blender
  - **make sure you're using [Pure3D Editor 4.4+](https://donutteam.com/downloads/Pure3DEditor4)**
  - Open any level's X_TERRA.p3d file
  - `Tools` > `Export All Path...`
  - In blender: `WMDE Paths` > `File Management Tab` > `Import Paths...`
 
-### To export paths from blender file:
+### Blender -> P3D
  - `WMDE Paths` > `File Management Tab` > `Export Paths...`
  - **make sure you're using [Pure3D Editor 4.4+](https://donutteam.com/downloads/Pure3DEditor4)**
  - Open any level's X_TERRA.p3d file
