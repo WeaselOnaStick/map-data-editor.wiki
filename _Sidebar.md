@@ -1,6 +1,6 @@
 # [Setting up](Home)
 # **Main Modules**
-### Roads Module
+### Roads Module 🛣
 1. [About Road Networks](about-road-networks)
    - [Roads](about-road-networks#roads)
    - [Road Shapes](about-road-networks#road-shapes)
@@ -12,19 +12,19 @@
 
 ***
 
-### Paths Module
+### Paths Module 🚸
 1. [A little bit about paths](a-little-bit-about-paths)
 2. [File Management Tab](Paths-file-management-tab)
 3. [Pedestrian Paths Tab](pedestrian-paths-tab)
 
 ***
 
-### Fences Module
+### Fences Module 🧱
 1. [A little bit about fences](a-little-bit-about-fences)
 2. [File Management Tab](Fences-file-management-tab)
 3. [Fences Tab](fences-tab)
 
 ***
 
-### Locators Module
+### Locators Module 📍
  #TODO
