@@ -10,7 +10,6 @@ Latest stable release:
 
 Latest experimental release:
  * [Download master ZIP from this link](https://github.com/WeaselOnaStick/map-data-editor/archive/master.zip)
- * Rename both the zip and the folder inside the zip from `map-data-editor-master` to `map-data-editor`
  * In Blender: `Edit` > `Preferences` > `Add-ons` > `Install...`
  * Choose a ZIP you just downloaded
  * Enable the add-on
