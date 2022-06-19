@@ -1,5 +1,6 @@
-Welcome to the map-data-editor wiki! I will try to explain everything you need to know to effectively use this tool.
-###### (Navigate other parts of the wiki using the sidebar to your right ->)
+Welcome to **W**easel's **M**ap **D**ata **E**ditor (WMDE for short) wiki! I will try to explain everything you need to know to effectively use this tool.
+
+(Navigate other parts of the wiki using the sidebar to your right ->)
 # Setting up
 ## How To Install the addon:
 Latest stable release:
