@@ -20,8 +20,4 @@ Latest experimental release:
 
 ![](https://i.imgur.com/hmmXrz0.png)
 
-Now you should be ready to use the add-on. Navigate the sidebar for more info about each module or use these handy links:
- * Roads Module
- * Paths Module
- * Fences Module
- * ~~Locators Module~~ \#TODO
+Now you should be ready to use the add-on. For more info about each module navigate the sidebar, and remember to read tooltips while hovering over various buttons, fields and panels.
