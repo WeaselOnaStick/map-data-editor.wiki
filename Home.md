@@ -21,7 +21,7 @@ Latest experimental release:
 ![](https://i.imgur.com/hmmXrz0.png)
 
 Now you should be ready to use the add-on. Navigate the sidebar for more info about each module or use these handy links:
- * [Roads Module](Roads-Module)
- * [Paths Module](Paths-Module)
- * [Fences Module](Fences-Module)
- * ~~[Locators Module](Locators-Module)~~ \#TODO
+ * Roads Module
+ * Paths Module
+ * Fences Module
+ * ~~Locators Module~~ \#TODO
