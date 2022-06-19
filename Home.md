@@ -3,7 +3,7 @@ Welcome to the map-data-editor wiki! I will try to explain everything you need t
 # Setting up
 ## How To Install the addon:
 Latest stable release:
- * [Download latest zip from https://github.com/WeaselOnaStick/map-data-editor/releases/latest](https://github.com/WeaselOnaStick/map-data-editor/releases/latest)
+ * [Download latest zip from https://github.com/WeaselOnaStick/map-data-editor/releases/latest](https://github.com/WeaselOnaStick/map-data-editor/releases/latest) (`Assets` > `map_data_editor_X.Y.Z.zip`)
  * In Blender: `Edit` > `Preferences` > `Add-ons` > `Install...`
  * Choose a ZIP you just downloaded
  * Enable the add-on
